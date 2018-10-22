@@ -1,0 +1,1 @@
+Canvas HTML5, incluye ejemplos de dibujo de imagenes en Canvas HTML5, animaciones delimitadas por timers, así como el manejo de imagenes, entre otros ejemplos divertidos con físicas.
